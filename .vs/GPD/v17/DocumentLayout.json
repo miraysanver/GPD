@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C0B9D7D-8609-4172-9688-076BB855FB24}|Hafta__4\\Hafta__4.csproj|c:\\users\\miray\\desktop\\multishop\\gpd\\hafta__4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C0B9D7D-8609-4172-9688-076BB855FB24}|Hafta__4\\Hafta__4.csproj|solutionrelative:hafta__4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C0B9D7D-8609-4172-9688-076BB855FB24}|Hafta__4\\Hafta__4.csproj|c:\\users\\miray\\desktop\\multishop\\gpd\\hafta__4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{7C0B9D7D-8609-4172-9688-076BB855FB24}|Hafta__4\\Hafta__4.csproj|solutionrelative:hafta__4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B91678-6171-4605-A662-EB053DB6F3B5}|Hafta_5\\Hafta_5.csproj|c:\\users\\miray\\desktop\\multishop\\gpd\\hafta_5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44B91678-6171-4605-A662-EB053DB6F3B5}|Hafta_5\\Hafta_5.csproj|solutionrelative:hafta_5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44B91678-6171-4605-A662-EB053DB6F3B5}|Hafta_5\\Hafta_5.csproj|C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\hafta_5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44B91678-6171-4605-A662-EB053DB6F3B5}|Hafta_5\\Hafta_5.csproj|solutionrelative:hafta_5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 295,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta__4\\Form1.cs",
+              "RelativeDocumentMoniker": "Hafta__4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta__4\\Form1.cs",
+              "RelativeToolTip": "Hafta__4\\Form1.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwEgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:53:37.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta__4\\Form1.cs",
+              "RelativeDocumentMoniker": "Hafta__4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta__4\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Hafta__4\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T20:53:15.981Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta_5\\Form1.cs",
+              "RelativeDocumentMoniker": "Hafta_5\\Form1.cs",
+              "ToolTip": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta_5\\Form1.cs",
+              "RelativeToolTip": "Hafta_5\\Form1.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:43:02.628Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta_5\\Form1.cs",
+              "RelativeDocumentMoniker": "Hafta_5\\Form1.cs",
+              "ToolTip": "C:\\Users\\Miray\\Desktop\\MultiShop\\GPD\\Hafta_5\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Hafta_5\\Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-22T11:38:41.492Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 105,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

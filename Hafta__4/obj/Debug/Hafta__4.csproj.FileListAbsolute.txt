@@ -1,0 +1,10 @@
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\bin\Debug\Hafta__4.exe.config
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\bin\Debug\Hafta__4.exe
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\bin\Debug\Hafta__4.pdb
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.csproj.AssemblyReference.cache
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.Form1.resources
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.Properties.Resources.resources
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.csproj.GenerateResource.cache
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.csproj.CoreCompileInputs.cache
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.exe
+C:\Users\Miray\Desktop\MultiShop\GPD\Hafta__4\obj\Debug\Hafta__4.pdb
